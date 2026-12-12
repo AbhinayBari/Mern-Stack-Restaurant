@@ -54,7 +54,7 @@ function Login() {
     } catch (err) {
       setError(
         err.message === "Failed to fetch"
-          ? "Server se connection nahi ho raha. Backend check karo."
+          ? "Server connection failed."
           : err.message || "Login failed. Please try again."
       );
     } finally {
